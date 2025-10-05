@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Cricket Fanatic - Live Scores & News</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <img src="images/logo.png" alt="Cricket Fanatic Logo" class="logo"/>
+    <nav>
+      <a href="#live">Live Scores</a>
+      <a href="#news">News</a>
+      <a href="#blog">Blog</a>
+    </nav>
+  </header>
+  
+  <main>
+    <!-- Live Scores Widget Section -->
+    <section id="live" class="widget">
+      <h2>Live Match Scores</h2>
+      <div id="liveScores">
+        <!-- Live scores will be loaded here by app.js -->
+      </div>
+    </section>
+
+    <!-- Latest News Section -->
+    <section id="news">
+      <h2>Latest Cricket News</h2>
+      <div class="news-list" id="newsList">
+        <!-- News articles will appear here -->
+      </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section id="blog">
+      <h2>Featured Blogs & Opinion</h2>
+      <div class="blog-list" id="blogList">
+        <!-- Blog posts will be rendered here -->
+      </div>
+    </section>
+  </main>
+  
+  <footer>
+    <p>&copy; 2025 Cricket Fanatic. Made with 🏏 for fans.</p>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>
